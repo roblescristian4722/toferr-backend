@@ -4,8 +4,8 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class TofferApp {
+public class ToferrApp {
 	public static void main(String[] args) {
-        SpringApplication.run(TofferApp.class, args);
+        SpringApplication.run(ToferrApp.class, args);
 	}
 }

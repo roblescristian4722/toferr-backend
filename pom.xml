@@ -8,8 +8,8 @@
 	</parent>
 	<artifactId>toffer-backend</artifactId>
 	<groupId>org.cristian</groupId>
-	<name>Toffer Backend</name>
-	<description>Toffer Backend</description>
+	<name>Toferr Backend</name>
+	<description>Toferr Backend</description>
 	<version>1.0-SNAPSHOT</version>
 	<url>http://toffer.duckdns.org</url>
 	<organization>
@@ -20,6 +20,17 @@
 		<main.basedir>${basedir}/../..</main.basedir>
 	</properties>
 	<dependencies>
+        <!-- Lombok -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.38</version>
+        </dependency>
+        <!-- Spring -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-jpa</artifactId>
+        </dependency>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-web</artifactId>
@@ -29,6 +40,12 @@
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+        <!-- H2 DB -->
+        <dependency>
+            <groupId>com.h2database</groupId>
+            <artifactId>h2</artifactId>
+            <version>2.3.232</version>
+        </dependency>
 	</dependencies>
 	<build>
 		<plugins>

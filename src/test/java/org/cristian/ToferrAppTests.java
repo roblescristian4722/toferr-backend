@@ -25,12 +25,12 @@ import org.springframework.boot.test.OutputCapture;
 import static org.junit.Assert.assertTrue;
 
 /**
- * Tests for {@link TofferApp}.
+ * Tests for {@link ToferrApp}.
  * 
  * @author Dave Syer
  * @author Phillip Webb
  */
-public class TofferAppTests {
+public class ToferrAppTests {
 
 	@Rule
 	public OutputCapture outputCapture = new OutputCapture();
@@ -54,14 +54,14 @@ public class TofferAppTests {
 
 	@Test
 	public void testDefaultSettings() throws Exception {
-		TofferApp.main(new String[0]);
+		ToferrApp.main(new String[0]);
 		String output = this.outputCapture.toString();
 		assertTrue("Wrong output: " + output, output.contains("Hello Phil"));
 	}
 
 	@Test
 	public void testCommandLineOverrides() throws Exception {
-		TofferApp.main(new String[] { "--name=Gordon" });
+		ToferrApp.main(new String[] { "--name=Gordon" });
 		String output = this.outputCapture.toString();
 		assertTrue("Wrong output: " + output, output.contains("Hello Gordon"));
 	}
