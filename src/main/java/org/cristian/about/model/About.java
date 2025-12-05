@@ -10,10 +10,11 @@ import lombok.Data;
 @Data
 public class About {
     @Id
-    @GeneratedValue(strategy = GenerationType.SEQUENCE)
-    Integer id;
-    String bio;
-    Double yearsOfExp;
-    String employmentStatus;
-    String location;
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Integer id;
+    private String bio;
+    private Double totalYearsOfExp;
+    private String employer;
+    private Boolean employed;
+    private String location;
 }

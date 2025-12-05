@@ -19,8 +19,8 @@ public class AboutService {
         return repo.findAll()
                 .stream()
                 .map(e -> new AboutDTO(
-                        e.getId(), e.getBio(), e.getYearsOfExp(),
-                                e.getEmploymentStatus(), e.getLocation()))
+                        e.getId(), e.getBio(), e.getTotalYearsOfExp(),
+                                e.getEmployer(), e.getEmployed(), e.getLocation()))
                 .collect(Collectors.toList());
     }
 }

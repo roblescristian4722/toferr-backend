@@ -7,9 +7,10 @@ import lombok.Data;
 @AllArgsConstructor
 @Data
 public class AboutDTO {
-    int id;
-    String bio;
-    Double yearsOfExp;
-    String employmentStatus;
-    String location;
+    private Integer id;
+    private String bio;
+    private Double totalYearsOfExp;
+    private String employer;
+    private boolean employed;
+    private String location;
 }
